@@ -80,4 +80,4 @@ Missing values differ across development groups; estimates can introduce bias, p
 
 ## Reproducibility and AI disclosure
 
-The accompanying notebook is reconstructed from the team's original chat-assisted implementation; the original executed Colab notebook was not available for this export. It contains no fabricated output. Prefer the original executed notebook if available. ChatGPT assisted with code suggestions, debugging and documentation. The team ran the original analysis and inspected the reported outputs; this reconstructed version has only been checked for notebook structure and Python syntax, not executed against the source datasets.
+This repository includes the original team notebook with saved analysis results and visualizations. ChatGPT assisted with code development, debugging, and documentation. The team executed the analysis and reviewed the results.
